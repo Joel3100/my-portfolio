@@ -1,10 +1,12 @@
 export default function About() {
   const strengths = [
-    "Clean Code",
+    "Clean & Maintainable Code",
     "Responsive Design",
+    "UI/UX Focus",
     "Attention to Detail",
     "Fast Learner",
     "Problem Solving",
+    "Clear Communication"
   ];
 
   return (
@@ -15,15 +17,15 @@ export default function About() {
           <h2 className="mb-6 text-3xl font-bold text-gray-900">About Me</h2>
 
           <p className="mb-4 text-lg leading-relaxed text-gray-600">
-            I'm Eyuel, a Computer Science student and self-taught full-stack web developer passionate about building modern, responsive, and user-friendly web applications. I work across the frontend and backend, turning ideas and designs into clean, functional, and production-ready applications.
+            I’m a Web Developer specializing in modern, responsive, and user-friendly websites. I help businesses and organizations turn their ideas or outdated websites into professional digital experiences that look great and work smoothly across desktop, tablet, and mobile.
           </p>
 
           <p className="mb-4 text-lg leading-relaxed text-gray-600">
-            I specialize in technologies like React, TypeScript, Tailwind CSS, Node.js, and PostgreSQL, with a focus on creating reliable solutions that provide a great user experience.
+            I specialize in website development, redesign, responsive UI implementation, and Figma-to-React development using React, Next.js, TypeScript, JavaScript, Tailwind CSS, and modern web technologies.
           </p>
 
           <p className="text-lg leading-relaxed text-gray-600 ">
-            I'm currently open to freelance opportunities, helping individuals, startups, and businesses bring their ideas to life—from converting Figma designs into responsive websites to building complete full-stack web applications from scratch.
+            My focus is clean design, usability, performance, maintainable code, and delivering websites that effectively communicate a business's services and brand.
           </p>
         </div>
 

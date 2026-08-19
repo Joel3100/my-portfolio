@@ -1,6 +1,6 @@
 import type { IconType } from "react-icons";
 import { FaFigma, FaShoppingCart, FaBug, FaServer, FaSearch } from "react-icons/fa";
-import { MdDashboard, MdSpeed, MdOutlineDevicesOther } from "react-icons/md";
+import { MdDashboard, MdSpeed, MdOutlineDevicesOther, MdBuild } from "react-icons/md";
 import { TbApi, TbCode } from "react-icons/tb";
 
 export interface Service {
@@ -54,6 +54,11 @@ export const services: Service[] = [
     title: "Responsive Design",
     description: "Make your website look and work great on every screen size.",
     icon: MdOutlineDevicesOther,
+  },
+  {
+    title: "Website Redesign & Maintenance",
+    description: "Refresh existing websites and keep them secure, reliable, and up to date.",
+    icon: MdBuild,
   },
   {
     title: "SEO Optimization",

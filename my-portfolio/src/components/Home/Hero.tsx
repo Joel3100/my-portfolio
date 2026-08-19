@@ -15,6 +15,9 @@ export default function Hero() {
           <h2 className="mt-3 text-xl font-medium text-blue-600 md:text-2xl">
             Full-Stack Website Developer
           </h2>
+          <h3 className="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-gray-500 md:text-base">
+            Website Designer & Developer
+          </h3>
           <p className="max-w-md mx-auto mt-5 text-lg text-gray-600 md:mx-0">
             I build modern, responsive, and reliable full-stack web applications that help businesses turn ideas into practical digital solutions.
           </p>
